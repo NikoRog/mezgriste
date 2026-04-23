@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sr-Latn-RS">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POST_TITLE - Srčika</title>
+  <meta
+    name="description"
+    content="POST_DESCRIPTION"
+  >
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="mini-header">
+    <a class="mini-logo" href="../index.html">Srčika</a>
+    <nav class="mini-nav" aria-label="Glavna navigacija">
+      <!-- YOUTUBE_LINK zameni pravim URL-om kada postoji. -->
+      <a href="YOUTUBE_LINK" target="_blank" rel="noreferrer">YouTube</a>
+      <button class="theme-toggle" type="button" aria-label="Promeni svetli ili tamni mod">mod</button>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <a class="back-link reveal" href="../index.html" id="top">nazad</a>
+
+    <article class="post-layout reveal">
+      <header>
+        <!-- POST_DATE format: 23.04.2026. -->
+        <p class="post-meta">POST_DATE</p>
+        <h1>POST_TITLE</h1>
+      </header>
+
+      <!-- POST_IMAGE stavi u images/ i ovde koristi ../images/ime-slike.jpg -->
+      <img
+        class="post-cover"
+        src="../images/POST_IMAGE"
+        alt="POST_IMAGE_ALT"
+      >
+
+      <section class="post-copy">
+        <!-- Ovde ide tekst članka. Dodaj ili obriši <p> blokove po potrebi. -->
+        <p>
+          POST_PARAGRAPH_1
+        </p>
+        <p>
+          POST_PARAGRAPH_2
+        </p>
+      </section>
+
+      <section class="embed-box">
+        <h2>Igraj verziju</h2>
+        <!-- POST_ITCH_EMBED_URL je src iz itch.io embed koda. Igra se učitava tek na klik. -->
+        <div
+          class="game-loader"
+          data-game-src="POST_ITCH_EMBED_URL"
+          data-game-title="POST_TITLE na itch.io"
+        >
+          <p class="terminal-line">&gt; igra nije pokrenuta</p>
+          <button class="launch-game" type="button">Pokreni igru</button>
+        </div>
+      </section>
+
+      <section class="link-box">
+        <h2>Linkovi</h2>
+        <!-- Opcioni linkovi. Ako nisu potrebni, obriši celu link-box sekciju. -->
+        <div class="link-list">
+          <a href="POST_ITCH_PAGE_URL" target="_blank" rel="noreferrer">itch.io strana</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <button class="top-button" type="button" aria-label="Idi na vrh strane">↑</button>
+  <script src="../script.js"></script>
+</body>
+</html>
